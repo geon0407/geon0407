@@ -21,8 +21,14 @@ Studying AI and computer engineering at GIST, with a focus on efficient AI syste
 - 🔬 [SYMPLE Lab](https://symplelab.com/), GIST · Undergraduate Research Intern `2026.08 ~`
 - 👨‍🏫 [Math](https://math.gist.ac.kr/), GIST · Recitation TA `2026.03 ~`
   - Calculus (GS1001), Multivariable Calculus (MM2001)
+- 🎓 [EECS](https://eecs.gist.ac.kr/), GIST · Undergraduate Student `2022.03 ~`
+
+<details>
+<summary>Previously</summary>
+
 - 🪖 3rd Special Forces Brigade (Airborne), [ROK Army](https://www.army.mil.kr/) · Sergeant `2024.03 ~ 2025.09`
   - Completed mandatory military service
 - 🎉 [Student Council](https://www.instagram.com/mooooo_naeng2/), GIST · Member `2022.04 ~ 2024.02`
   - Cultural Events Committee
-- 🎓 [EECS](https://eecs.gist.ac.kr/), GIST · Undergraduate Student `2022.03 ~`
+
+</details>
