@@ -19,8 +19,8 @@ Studying AI and computer engineering at GIST, with a focus on efficient AI syste
 
 ### 🏛️ Organizations
 - 🔬 [SYMPLE Lab](https://symplelab.com/), GIST · Undergraduate Research Intern `2026.08 ~`
-- 👨‍🏫 [Math](https://math.gist.ac.kr/), GIST · Recitation TA `2026.03 ~`
-  - Calculus (GS1001), Multivariable Calculus (MM2001)
+- 👨‍🏫 [Math](https://math.gist.ac.kr/), GIST · Teaching Assistant `2026.03 ~`
+  - Led recitation sessions for Calculus (GS1001) and Multivariable Calculus (MM2001)
 - 🎓 [EECS](https://eecs.gist.ac.kr/), GIST · Undergraduate Student `2022.03 ~`
 
 <details>
